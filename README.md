@@ -1,3 +1,5 @@
+
+
 # CapCutAPI-Complete
 
 🎬 **CapCut API 完整版** - 功能强大的视频编辑API服务，基于剪映(CapCut/JianYing)核心功能实现
@@ -131,7 +133,7 @@ brew install ffmpeg
 # 启动HTTP API服务器
 python capcut_server.py
 
-# 启动MCP服务器
+# 启动MCP服务器（默认端口5001）
 python mcp_server.py
 ```
 
